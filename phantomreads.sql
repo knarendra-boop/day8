@@ -1,0 +1,8 @@
+SET SESSION TRANSACTION ISOLATION LEVEL SERIALIZABLE;
+START TRANSACTION;
+
+SELECT wallet_id, balance
+FROM wallets
+WHERE balance > 2000;
+
+set autocommit = 0;
